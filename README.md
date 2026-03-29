@@ -1,6 +1,6 @@
 ﻿# Mad Godot Plus Rust 🧸
 
-Using 'Rust-Godot' to demonstrate how to create 
+Using 'Godot-Rust' to demonstrate how to create 
 addon plugin in 'Godot' game engine.
 
 ## Tech Stack 
