@@ -1,7 +1,9 @@
 ﻿# Mad Godot Plus Rust 🧸
 
-Using 'Godot-Rust' to demonstrate how to create 
-addon plugin in 'Godot' game engine.
+Using 'Godot-Rust' to demonstrate how to
+building a **Hybrid Plugin** combining 
+GDScript (Editor Plugin) & Rust (GDExtension)
+
 
 ## Tech Stack 
 - 🌀 Rust-Godot
